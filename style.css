@@ -1,0 +1,53 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    font-size: 10rem;
+    background-image: url(./Assets/tavga-k-s-6Qq9xVZYYEw-unsplash.jpg);
+    width:100%;
+    height:900px;
+}
+
+
+ 
+.letter-click{
+    width:55%;
+    height:300px;
+    background-color:#F9F8F6;
+    margin-top:20%;
+    border-radius:50px;
+    left: 15px;   
+}
+
+a{
+    text-decoration: none;
+    font-size:0.5em;
+    font-family: "Quintessential";
+    color:#FF9898;
+    position: relative;
+    left:13%;
+    top:10%;
+}
+
+@media (max-width:685px){
+    a{
+      font-size:35px;
+      position:relative;
+      top:10%;
+      left: 35%;
+      
+    }
+
+    .letter-click{
+        width:50%;
+
+    }
+}
+
+@media (min-width:1336px){
+       a{
+        position: relative;
+        left:38%;
+       }
+}
